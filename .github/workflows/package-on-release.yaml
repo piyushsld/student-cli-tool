@@ -27,7 +27,7 @@ jobs:
       - name: List dist contents
         run: ls -la dist/
 
-     - name: Upload assets to release
+      - name: Upload assets to release
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
